@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T18:11:11Z",
+  "_captured_run_id": "r_427db5b73cdf4f99af9a6df96821287b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote House_price (31 rows, 81 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

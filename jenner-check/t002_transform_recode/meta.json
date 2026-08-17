@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_transform_recode",
+  "source_file": "HousePricePrediction.sas",
+  "source_blob_sha": "94ff845f2432d5764fe142e43a41ebc193859b1d",
+  "source_commit": "7d00827d021de2743e0e45ff001cf73e2e3dfffe",
+  "notes": "The full ~50-variable categorical recode DATA step (House_price2, verbatim from lines 17-380) plus the post-transform PROC MEANS, fed by the same inline-DATALINES substitute for PROC IMPORT described in t001. Recode logic untouched."
+}

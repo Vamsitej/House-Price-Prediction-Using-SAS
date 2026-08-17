@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_univariate",
+  "source_file": "HousePricePrediction.sas",
+  "source_blob_sha": "94ff845f2432d5764fe142e43a41ebc193859b1d",
+  "source_commit": "7d00827d021de2743e0e45ff001cf73e2e3dfffe",
+  "notes": "Inline-data prelude followed by the three PROC UNIVARIATE calls (GarageCars, OverallQual, GrLivArea with probplot) from lines 425-446, verbatim."
+}

@@ -1,0 +1,45 @@
+                                      Means Procedure to check for Missing Values
+
+                                                  The MEANS Procedure
+
+ Variable        N Miss        N
+ -------------------------------
+ Id                   0       31
+ MSSubClass           0       31
+ LotArea              0       31
+ OverallQual          0       31
+ OverallCond          0       31
+ YearBuilt            0       31
+ YearRemodAdd         0       31
+ MasVnrArea           0       31
+ BsmtFinSF1           0       31
+ BsmtFinSF2           0       31
+ BsmtUnfSF            0       31
+ TotalBsmtSF          0       31
+ _1stFlrSF            0       31
+ _2ndFlrSF            0       31
+ LowQualFinSF         0       31
+ GrLivArea            0       31
+ BsmtFullBath         0       31
+ BsmtHalfBath         0       31
+ FullBath             0       31
+ HalfBath             0       31
+ BedroomAbvGr         0       31
+ KitchenAbvGr         0       31
+ TotRmsAbvGrd         0       31
+ Fireplaces           0       31
+ GarageYrBlt          3       28
+ GarageCars           0       31
+ GarageArea           0       31
+ WoodDeckSF           0       31
+ OpenPorchSF          0       31
+ EnclosedPorch        0       31
+ _3SsnPorch           0       31
+ ScreenPorch          0       31
+ PoolArea             0       31
+ MiscVal              0       31
+ MoSold               0       31
+ YrSold               0       31
+ SalePrice            0       31
+ -------------------------------
+

@@ -1,0 +1,259 @@
+                                      Means Procedure to check for Missing Values
+
+                                                  The MEANS Procedure
+
+ Variable        N Miss        N
+ -------------------------------
+ Id                   0       31
+ MSSubClass           0       31
+ LotArea              0       31
+ OverallQual          0       31
+ OverallCond          0       31
+ YearBuilt            0       31
+ YearRemodAdd         0       31
+ MasVnrArea           0       31
+ BsmtFinSF1           0       31
+ BsmtFinSF2           0       31
+ BsmtUnfSF            0       31
+ TotalBsmtSF          0       31
+ _1stFlrSF            0       31
+ _2ndFlrSF            0       31
+ LowQualFinSF         0       31
+ GrLivArea            0       31
+ BsmtFullBath         0       31
+ BsmtHalfBath         0       31
+ FullBath             0       31
+ HalfBath             0       31
+ BedroomAbvGr         0       31
+ KitchenAbvGr         0       31
+ TotRmsAbvGrd         0       31
+ Fireplaces           0       31
+ GarageYrBlt          3       28
+ GarageCars           0       31
+ GarageArea           0       31
+ WoodDeckSF           0       31
+ OpenPorchSF          0       31
+ EnclosedPorch        0       31
+ _3SsnPorch           0       31
+ ScreenPorch          0       31
+ PoolArea             0       31
+ MiscVal              0       31
+ MoSold               0       31
+ YrSold               0       31
+ SalePrice            0       31
+ -------------------------------
+
+                                      Means Procedure to check for Missing Values
+
+                                                  The MEANS Procedure
+
+ Variable            N Miss        N
+ -----------------------------------
+ Id                       0       31
+ MSSubClass               0       31
+ LotArea                  0       31
+ OverallQual              0       31
+ OverallCond              0       31
+ YearBuilt                0       31
+ YearRemodAdd             0       31
+ MasVnrArea               0       31
+ BsmtFinSF1               0       31
+ BsmtFinSF2               0       31
+ BsmtUnfSF                0       31
+ TotalBsmtSF              0       31
+ _1stFlrSF                0       31
+ _2ndFlrSF                0       31
+ LowQualFinSF             0       31
+ GrLivArea                0       31
+ BsmtFullBath             0       31
+ BsmtHalfBath             0       31
+ FullBath                 0       31
+ HalfBath                 0       31
+ BedroomAbvGr             0       31
+ KitchenAbvGr             0       31
+ TotRmsAbvGrd             0       31
+ Fireplaces               0       31
+ GarageYrBlt              0       31
+ GarageCars               0       31
+ GarageArea               0       31
+ WoodDeckSF               0       31
+ OpenPorchSF              0       31
+ EnclosedPorch            0       31
+ _3SsnPorch               0       31
+ ScreenPorch              0       31
+ PoolArea                 0       31
+ MiscVal                  0       31
+ MoSold                   0       31
+ YrSold                   0       31
+ SalePrice                0       31
+ MSZoning_new             0       31
+ Street_new               0       31
+ Alley_new                0       31
+ LotShape_new             0       31
+ LandContour_new          0       31
+ Utilities_new            0       31
+ LotConfig_new            0       31
+ LandSlope_new            0       31
+ Neighborhood_new         0       31
+ Condition1_new           0       31
+ Condition2_new           0       31
+ BldgType_new             0       31
+ HouseStyle_new           0       31
+ RoofStyle_new            0       31
+ RoofMatl_new             0       31
+ Exterior1st_new          0       31
+ Exterior2nd_new          0       31
+ MasVnrType_new           0       31
+ ExterQual_new            0       31
+ ExterCond_new            0       31
+ Foundation_new           0       31
+ BsmtQual_new             0       31
+ BsmtCond_new             0       31
+ BsmtExposure_new         0       31
+ BsmtFinType1_new         0       31
+ BsmtFinType2_new         0       31
+ Heating_new              0       31
+ HeatingQC_new            0       31
+ CentralAir_new           0       31
+ Electrical_new           0       31
+ KitchenQual_new          0       31
+ Functional_new           0       31
+ FireplaceQu_new          0       31
+ GarageType_new           0       31
+ GarageFinish_new         0       31
+ GarageQual_new           0       31
+ GarageCond_new           0       31
+ PavedDrive_new           0       31
+ PoolQC_new               0       31
+ Fence_new                0       31
+ MiscFeature_new          0       31
+ SaleType_new             0       31
+ SaleCondition_new        0       31
+ -----------------------------------
+
+                                           Univariate Analysis on GarageCars
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  GarageCars
+
+                                                        Moments
+
+                            N                          31    Sum Weights                 31
+                            Mean               1.67741935    Sum Observations            52
+                            Std Deviation       0.7477565    Variance            0.55913978
+                            Skewness           -0.9141403    Kurtosis            0.75848661
+                            Uncorrected SS            104    Corrected SS        16.7741935
+                            Coeff Variation    44.5777914    Std Error Mean      0.13430103
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      1.67742     Std Deviation            0.74776
+                                 Median    2.00000     Variance                 0.55914
+                                 Mode      2.00000     Range                    3.00000
+                                                       Interquartile Range      1.00000
+
+
+                                                         Modes
+ 
+                                                     Mode    Count
+
+                                                        2       20
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t     12.49    Pr > |t|    <.0001
+                                    Sign           M        14    Pr >= |M|   <.0001
+                                    Signed Rank    S       203    Pr >= |S|   <.0001
+
+                                           Univariate Analysis on OverallQual
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  OverallQual
+
+                                                        Moments
+
+                            N                          31    Sum Weights                 31
+                            Mean               6.12903226    Sum Observations           190
+                            Std Deviation       1.3599494    Variance            1.84946237
+                            Skewness           0.34646202    Kurtosis            -0.4460864
+                            Uncorrected SS           1220    Corrected SS         55.483871
+                            Coeff Variation    22.1886481    Std Error Mean      0.24425412
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      6.12903     Std Deviation            1.35995
+                                 Median    6.00000     Variance                 1.84946
+                                 Mode      5.00000     Range                    5.00000
+                                                       Interquartile Range      2.00000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 9.
+
+
+                                                         Modes
+ 
+                                                     Mode    Count
+
+                                                        5        9
+                                                        7        9
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  25.09285    Pr > |t|    <.0001
+                                    Sign           M      15.5    Pr >= |M|   <.0001
+                                    Signed Rank    S       248    Pr >= |S|   <.0001
+
+                                                   Q-Q Plot GrLivArea
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  GrLivArea
+
+                                                        Moments
+
+                            N                          31    Sum Weights                 31
+                            Mean               1468.51613    Sum Observations         45524
+                            Std Deviation      429.902304    Variance            184815.991
+                            Skewness           0.10127599    Kurtosis            0.05660678
+                            Uncorrected SS       72397208    Corrected SS        5544479.74
+                            Coeff Variation    29.2746056    Std Error Mean      77.2127332
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     1468.51613     Std Deviation          429.90230
+                                 Median   1456.00000     Variance               184815.99140
+                                 Mode     900.00000     Range                  1950.00000
+                                                       Interquartile Range    662.00000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 2.
+
+
+                                                         Modes
+ 
+                                                     Mode    Count
+
+                                                      900        2
+                                                     1710        2
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  19.01909    Pr > |t|    <.0001
+                                    Sign           M      15.5    Pr >= |M|   <.0001
+                                    Signed Rank    S       248    Pr >= |S|   <.0001
+

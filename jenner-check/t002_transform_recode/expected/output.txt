@@ -1,0 +1,133 @@
+                                      Means Procedure to check for Missing Values
+
+                                                  The MEANS Procedure
+
+ Variable        N Miss        N
+ -------------------------------
+ Id                   0       31
+ MSSubClass           0       31
+ LotArea              0       31
+ OverallQual          0       31
+ OverallCond          0       31
+ YearBuilt            0       31
+ YearRemodAdd         0       31
+ MasVnrArea           0       31
+ BsmtFinSF1           0       31
+ BsmtFinSF2           0       31
+ BsmtUnfSF            0       31
+ TotalBsmtSF          0       31
+ _1stFlrSF            0       31
+ _2ndFlrSF            0       31
+ LowQualFinSF         0       31
+ GrLivArea            0       31
+ BsmtFullBath         0       31
+ BsmtHalfBath         0       31
+ FullBath             0       31
+ HalfBath             0       31
+ BedroomAbvGr         0       31
+ KitchenAbvGr         0       31
+ TotRmsAbvGrd         0       31
+ Fireplaces           0       31
+ GarageYrBlt          3       28
+ GarageCars           0       31
+ GarageArea           0       31
+ WoodDeckSF           0       31
+ OpenPorchSF          0       31
+ EnclosedPorch        0       31
+ _3SsnPorch           0       31
+ ScreenPorch          0       31
+ PoolArea             0       31
+ MiscVal              0       31
+ MoSold               0       31
+ YrSold               0       31
+ SalePrice            0       31
+ -------------------------------
+
+                                      Means Procedure to check for Missing Values
+
+                                                  The MEANS Procedure
+
+ Variable            N Miss        N
+ -----------------------------------
+ Id                       0       31
+ MSSubClass               0       31
+ LotArea                  0       31
+ OverallQual              0       31
+ OverallCond              0       31
+ YearBuilt                0       31
+ YearRemodAdd             0       31
+ MasVnrArea               0       31
+ BsmtFinSF1               0       31
+ BsmtFinSF2               0       31
+ BsmtUnfSF                0       31
+ TotalBsmtSF              0       31
+ _1stFlrSF                0       31
+ _2ndFlrSF                0       31
+ LowQualFinSF             0       31
+ GrLivArea                0       31
+ BsmtFullBath             0       31
+ BsmtHalfBath             0       31
+ FullBath                 0       31
+ HalfBath                 0       31
+ BedroomAbvGr             0       31
+ KitchenAbvGr             0       31
+ TotRmsAbvGrd             0       31
+ Fireplaces               0       31
+ GarageYrBlt              0       31
+ GarageCars               0       31
+ GarageArea               0       31
+ WoodDeckSF               0       31
+ OpenPorchSF              0       31
+ EnclosedPorch            0       31
+ _3SsnPorch               0       31
+ ScreenPorch              0       31
+ PoolArea                 0       31
+ MiscVal                  0       31
+ MoSold                   0       31
+ YrSold                   0       31
+ SalePrice                0       31
+ MSZoning_new             0       31
+ Street_new               0       31
+ Alley_new                0       31
+ LotShape_new             0       31
+ LandContour_new          0       31
+ Utilities_new            0       31
+ LotConfig_new            0       31
+ LandSlope_new            0       31
+ Neighborhood_new         0       31
+ Condition1_new           0       31
+ Condition2_new           0       31
+ BldgType_new             0       31
+ HouseStyle_new           0       31
+ RoofStyle_new            0       31
+ RoofMatl_new             0       31
+ Exterior1st_new          0       31
+ Exterior2nd_new          0       31
+ MasVnrType_new           0       31
+ ExterQual_new            0       31
+ ExterCond_new            0       31
+ Foundation_new           0       31
+ BsmtQual_new             0       31
+ BsmtCond_new             0       31
+ BsmtExposure_new         0       31
+ BsmtFinType1_new         0       31
+ BsmtFinType2_new         0       31
+ Heating_new              0       31
+ HeatingQC_new            0       31
+ CentralAir_new           0       31
+ Electrical_new           0       31
+ KitchenQual_new          0       31
+ Functional_new           0       31
+ FireplaceQu_new          0       31
+ GarageType_new           0       31
+ GarageFinish_new         0       31
+ GarageQual_new           0       31
+ GarageCond_new           0       31
+ PavedDrive_new           0       31
+ PoolQC_new               0       31
+ Fence_new                0       31
+ MiscFeature_new          0       31
+ SaleType_new             0       31
+ SaleCondition_new        0       31
+ -----------------------------------
+
