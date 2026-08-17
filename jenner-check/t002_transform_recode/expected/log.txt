@@ -1,0 +1,26 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option TITLE changed to Load sample data (adapted from HousePricePrediction.sas's PROC IMPORT of house_price.csv).
+NOTE: DATA House_price
+
+NOTE: Processing inline DATALINES (31 lines)
+
+NOTE: Read 31 rows from DATALINES.
+NOTE: Wrote House_price (31 rows, 81 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Means Procedure to check for Missing Values.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Transform Data for Regression.
+NOTE: DATA House_price2
+
+
+NOTE: Read 31 rows from House_price.
+NOTE: Wrote House_price2 (31 rows, 125 columns).
+NOTE: DATA elapsed:
+  wall  0.02 seconds
+  cpu   0.02 seconds
+NOTE: Option TITLE changed to Means Procedure to check for Missing Values.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

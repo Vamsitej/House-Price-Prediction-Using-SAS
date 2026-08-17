@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_means",
+  "source_file": "HousePricePrediction.sas",
+  "source_blob_sha": "94ff845f2432d5764fe142e43a41ebc193859b1d",
+  "source_commit": "7d00827d021de2743e0e45ff001cf73e2e3dfffe",
+  "notes": "PROC MEANS NMISS from lines 1-13 of HousePricePrediction.sas. The author's PROC IMPORT of a hardcoded Windows path (\\vamsitejgadivemula\\Downloads\\house_price.csv) is replaced with an equivalent inline DATA step (INFILE DATALINES DLM='|' DSD + INPUT + DATALINES) carrying a 31-row sample drawn from the repo's own house_price.csv (spread across the full 1460-row Kaggle set), preserving the same 80 columns/types PROC IMPORT would have inferred -- including LotFrontage as character, since "NA" appears in its guessing window, matching what the recode step downstream assumes."
+}
